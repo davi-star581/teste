@@ -1,0 +1,222 @@
+# Projeto: Meu Desempenho — Sistema de Organização e Recompensas Escolares
+
+Crie o layout completo de uma aplicação web chamada **Meu Desempenho**, destinada a estudantes que desejam organizar suas atividades escolares, acompanhar suas notas e receber recompensas financeiras de acordo com seu desempenho acadêmico e cumprimento de tarefas.
+
+O objetivo é criar uma interface moderna, intuitiva, organizada e agradável, com aparência de um produto SaaS profissional, mas com uma linguagem visual acessível ao público jovem.
+
+## 1. Identidade visual
+
+- Nome: Meu Desempenho.
+- Estilo: moderno, minimalista, jovem e profissional.
+- Interface limpa, com boa organização das informações.
+- Utilizar cores que transmitam produtividade, confiança e motivação.
+- Sugestão de paleta: azul como cor principal, verde para conquistas e recompensas, tons neutros para fundos e textos.
+- Utilizar cards com cantos levemente arredondados.
+- Ícones simples e intuitivos.
+- Tipografia moderna e de fácil leitura.
+- Evitar excesso de cores, informações ou elementos decorativos.
+
+## 2. Estrutura principal
+
+Criar um painel administrativo com:
+
+- Menu lateral de navegação.
+- Cabeçalho superior com nome do sistema, notificações e perfil do estudante.
+- Área principal com indicadores e informações importantes.
+- Layout responsivo para desktop, tablet e celular.
+
+O menu lateral deverá conter:
+
+1. Dashboard
+2. Minha Agenda
+3. Quadro Kanban
+4. Minhas Matérias
+5. Minhas Notas
+6. Minhas Recompensas
+7. Relatórios
+8. Configurações
+
+## 3. Dashboard — Painel inicial
+
+Criar uma tela inicial com visão geral do desempenho escolar.
+
+Apresentar cards com:
+
+- Total de tarefas cadastradas.
+- Tarefas pendentes.
+- Tarefas concluídas.
+- Tarefas atrasadas.
+- Média geral das notas.
+- Total acumulado de recompensas.
+
+Adicionar também:
+
+- Gráfico de desempenho por matéria.
+- Gráfico de evolução das notas ao longo dos períodos.
+- Resumo das próximas atividades.
+- Últimas tarefas concluídas.
+- Últimas recompensas recebidas.
+
+O dashboard deve destacar visualmente o progresso do estudante.
+
+## 4. Minha Agenda
+
+Criar uma página para gerenciamento de atividades escolares.
+
+Permitir visualizar tarefas em formato de calendário, com opções de visualização mensal, semanal e diária.
+
+Cada tarefa deverá apresentar:
+
+- Nome da atividade.
+- Matéria relacionada.
+- Descrição.
+- Data de entrega.
+- Prioridade.
+- Status.
+
+Criar botão de adicionar tarefa.
+
+## 5. Quadro Kanban
+
+Criar um quadro visual com três colunas:
+
+- A fazer.
+- Em andamento.
+- Concluídas.
+
+Os cartões deverão apresentar título da tarefa, matéria, prazo e prioridade.
+
+Utilizar uma apresentação visual que permita identificar facilmente as tarefas atrasadas e concluídas.
+
+Preparar o layout para futura implementação de movimentação de cartões entre colunas.
+
+## 6. Minhas Matérias
+
+Criar uma tela para cadastrar e visualizar as matérias escolares.
+
+Cada matéria deverá apresentar:
+
+- Nome da matéria.
+- Professor (opcional).
+- Cor ou identificação visual.
+- Quantidade de tarefas relacionadas.
+- Média atual.
+- Desempenho no período.
+
+## 7. Minhas Notas
+
+Criar uma tela para registrar e acompanhar as notas escolares.
+
+Permitir selecionar:
+
+- Ano letivo.
+- Período: bimestre ou semestre.
+- Matéria.
+
+Exibir uma lista de avaliações contendo:
+
+- Nome da avaliação.
+- Tipo: prova, trabalho ou atividade.
+- Data.
+- Nota obtida.
+- Valor máximo.
+
+Apresentar a média por matéria e o desempenho geral.
+
+Criar gráficos comparativos para facilitar o acompanhamento da evolução escolar.
+
+## 8. Minhas Recompensas
+
+Esta é uma das funcionalidades mais importantes do sistema.
+
+Criar uma página financeira visualmente atrativa para demonstrar as recompensas conquistadas pelo estudante.
+
+Apresentar:
+
+- Saldo acumulado.
+- Total recebido por notas.
+- Total recebido por tarefas.
+- Total de bônus.
+- Total de penalidades.
+- Histórico de movimentações.
+
+Cada movimentação deverá apresentar sua origem, data, descrição e valor.
+
+Utilizar indicadores positivos e negativos de maneira visualmente clara.
+
+### Regras de recompensa por notas
+
+O sistema deverá futuramente calcular as recompensas conforme estas regras:
+
+- Nota menor ou igual a 5: não recebe recompensa.
+- Nota acima de 5 e abaixo de 7: recebe metade da nota em reais.
+- Nota 7 ou 8: recebe a nota mais R$ 1,00.
+- Nota 9: recebe o valor normal da nota.
+- Nota 10: recebe o dobro da nota.
+
+Exemplos:
+- Nota 5: R$ 0,00.
+- Nota 6: R$ 3,00.
+- Nota 7: R$ 8,00.
+- Nota 8: R$ 9,00.
+- Nota 9: R$ 9,00.
+- Nota 10: R$ 20,00.
+
+### Recompensas por tarefas
+
+O sistema também deverá permitir recompensas por tarefas concluídas, com valores configuráveis.
+
+## 9. Relatórios
+
+Criar uma área para visualizar:
+
+- Desempenho por matéria.
+- Evolução das notas.
+- Tarefas concluídas e pendentes.
+- Recompensas por período.
+- Histórico de desempenho escolar.
+
+Utilizar gráficos, indicadores e tabelas organizadas.
+
+## 10. Configurações
+
+Criar uma tela para configurar:
+
+- Dados do estudante.
+- Ano letivo.
+- Períodos escolares.
+- Valores das recompensas por tarefas.
+- Regras de recompensa.
+- Preferências do sistema.
+
+## 11. Responsividade
+
+Criar layouts adaptados para:
+
+- Desktop.
+- Tablet.
+- Smartphone.
+
+No celular, transformar o menu lateral em menu recolhível ou navegação apropriada para dispositivos móveis.
+
+Os cards, gráficos, tabelas e formulários deverão se adaptar ao tamanho da tela, mantendo boa legibilidade e usabilidade.
+
+## 12. Diretrizes de design
+
+- Utilizar componentes visuais consistentes em todas as telas.
+- Manter a mesma identidade visual.
+- Criar estados visuais para situações vazias, carregamento, sucesso e erro.
+- Utilizar dados fictícios realistas para demonstrar o funcionamento.
+- Priorizar clareza e facilidade de utilização.
+- Não criar uma interface infantil.
+- O resultado deverá parecer um sistema profissional que poderia ser comercializado futuramente.
+
+## Resultado esperado
+
+Gerar um conjunto de telas coerentes e integradas para o sistema Meu Desempenho.
+
+Priorizar inicialmente o Dashboard, Minha Agenda, Quadro Kanban, Minhas Notas e Minhas Recompensas.
+
+O layout deverá servir como referência visual para uma futura implementação utilizando Laravel, Blade, HTML, CSS e JavaScript.
+
+Importante: neste momento, o objetivo é criar somente a interface visual e o protótipo navegável. Não é necessário implementar banco de dados, autenticação real ou regras de negócio funcionais.
